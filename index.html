@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio Sites | Criação de Sites Profissionais</title>
+  <style>
+    /* Reset básico */
+    * {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+    body {background-color:#f9f9f9; color:#333;}
+    a {text-decoration:none; color: inherit;}
+    img {max-width:100%; display:block;}
+
+    /* Header */
+    header {display:flex; justify-content:space-between; align-items:center; padding:20px; background:#fff; position:sticky; top:0; z-index:100; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    header nav a {margin-left:20px; font-weight:bold; color:#333;}
+    header nav a:hover {color:#007BFF;}
+
+    /* Banner */
+    .hero {text-align:center; padding:80px 20px; background:#e6f0ff;}
+    .hero img {max-width:600px; margin:20px auto;}
+    .hero h1 {font-size:2.2rem; margin-bottom:10px; color:#007BFF;}
+    .hero p {font-size:1.1rem; margin-bottom:20px;}
+    .hero .btn {padding:15px 30px; background:#007BFF; color:#fff; border:none; cursor:pointer; font-weight:bold; border-radius:5px;}
+    .hero .btn:hover {background:#0056b3;}
+
+    /* Seções */
+    section {padding:60px 20px; max-width:1200px; margin:0 auto;}
+    section h2 {text-align:center; font-size:2rem; margin-bottom:40px; color:#007BFF;}
+    .sobre-nos, .servicos, .portfolio, .clientes, .contato {background:#fff; border-radius:10px; padding:40px; box-shadow:0 2px 10px rgba(0,0,0,0.1); margin-bottom:40px;}
+
+    /* Sobre nós */
+    .sobre-nos img {float:right; width:45%; margin-left:20px; border-radius:10px;}
+    .sobre-nos p {font-size:1.1rem; line-height:1.6;}
+    .diferenciais {display:flex; justify-content:space-around; margin-top:30px;}
+    .diferenciais div {text-align:center;}
+    .diferenciais img {width:60px; margin-bottom:10px;}
+
+    /* Serviços */
+    .servicos-container {display:flex; flex-wrap:wrap; justify-content:space-around;}
+    .servico {width:300px; background:#f1f5f9; margin:20px; padding:20px; border-radius:10px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+    .servico img {border-radius:10px; margin-bottom:15px;}
+    .servico h3 {margin-bottom:10px; color:#007BFF;}
+    .servico p {margin-bottom:10px;}
+    .servico span {font-weight:bold; color:#333; font-size:1.2rem;}
+
+    /* Portfólio */
+    .portfolio-container {display:flex; flex-wrap:wrap; justify-content:space-around;}
+    .portfolio-item {width:300px; margin:15px; border-radius:10px; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+    .portfolio-item img {border-radius:10px;}
+    .portfolio-item:hover {transform:scale(1.05); transition:0.3s;}
+
+    /* Clientes */
+    .clientes-container {display:flex; flex-wrap:wrap; justify-content:space-around;}
+    .cliente {width:250px; background:#f1f5f9; margin:15px; padding:20px; border-radius:10px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+    .cliente img {border-radius:50%; width:100px; margin-bottom:15px;}
+    .cliente p {font-style:italic;}
+
+    /* Contato */
+    .contato form {display:flex; flex-direction:column; max-width:500px; margin:0 auto;}
+    .contato input, .contato textarea {padding:12px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc; font-size:1rem;}
+    .contato button {padding:15px; background:#007BFF; color:#fff; border:none; font-weight:bold; cursor:pointer; border-radius:5px;}
+    .contato button:hover {background:#0056b3;}
+
+    /* Botão WhatsApp flutuante */
+    .whatsapp-btn {position:fixed; bottom:20px; right:20px; z-index:100; background:#25D366; width:60px; height:60px; border-radius:50%; display:flex; justify-content:center; align-items:center; cursor:pointer; box-shadow:0 2px 10px rgba(0,0,0,0.3);}
+    .whatsapp-btn img {width:35px;}
+    
+    /* Rodapé */
+    footer {text-align:center; padding:20px; background:#007BFF; color:#fff;}
+    
+    /* Responsivo */
+    @media(max-width:768px){
+      .sobre-nos img {float:none; width:100%; margin:0 0 20px 0;}
+      .servicos-container, .portfolio-container, .clientes-container {flex-direction:column; align-items:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://i.postimg.cc/9Q5KMJ2n/1774218831580.png" alt="Bio Sites Logo" width="150">
+    <nav>
+      <a href="#quem-somos">Quem Somos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Criação de Sites Profissionais com Hospedagem Inclusa | Valor Único</h1>
+    <p>Webdesign e marketing digital inteligentes. Conteúdo otimizado com IA para maior impacto. Campanhas otimizadas para maximizar conversões.</p>
+    <img src="https://i.postimg.cc/htLw7TPq/1774215480948.png" alt="Imagem Home">
+    <button class="btn" onclick="window.location.href='#contato'">Peça seu Orçamento</button>
+  </section>
+
+  <!-- Quem Somos -->
+  <section id="quem-somos" class="sobre-nos">
+    <h2>Quem Somos</h2>
+    <img src="https://i.postimg.cc/6prSGn5x/1774215565478.png" alt="Sobre Nós">
+    <p>Na Bio Sites, criamos sites e e-commerces modernos, rápidos e responsivos. Entregamos tudo funcionando, com hospedagem inclusa, sem mensalidades escondidas.</p>
+    <div class="diferenciais">
+      <div>
+        <img src="https://i.postimg.cc/L8KwXNRS/1774218159606.png" alt="Suporte Incluso">
+        <p>Suporte Incluso</p>
+      </div>
+      <div>
+        <img src="https://i.postimg.cc/8zQ95tDg/1774218164079.png" alt="Hospedagem Garantida">
+        <p>Hospedagem Garantida</p>
+      </div>
+      <div>
+        <img src="https://i.postimg.cc/sgdqXwyF/1774218434974.png" alt="Campanhas Otimizadas">
+        <p>Campanhas Otimizadas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="servicos">
+    <h2>O Que Oferecemos</h2>
+    <div class="servicos-container">
+      <div class="servico">
+        <img src="https://i.postimg.cc/L8KwXNRS/1774218159606.png" alt="Site Profissional">
+        <h3>Site Profissional</h3>
+        <p>Design moderno e responsivo, hospedagem inclusa, conteúdo otimizado com IA, campanhas otimizadas.</p>
+        <span>R$600</span>
+      </div>
+      <div class="servico">
+        <img src="https://i.postimg.cc/8zQ95tDg/1774218164079.png" alt="E-commerce">
+        <h3>E-commerce</h3>
+        <p>Loja online completa, pagamentos integrados, marketing digital inteligente, campanhas otimizadas.</p>
+        <span>R$1.400</span>
+      </div>
+      <div class="servico">
+        <img src="https://i.postimg.cc/sgdqXwyF/1774218434974.png" alt="Lead Page">
+        <h3>Lead Page</h3>
+        <p>Páginas focadas em captura de leads, design otimizado para conversão, conteúdo estratégico com IA.</p>
+        <span>R$150</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfólio -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portfólio</h2>
+    <div class="portfolio-container">
+      <a href="https://brasilialuxuryhomes.com.br/" target="_blank" class="portfolio-item">
+        <img src="https://i.postimg.cc/rmfzyDt7/Screenshot_20260322_194707_2.jpg" alt="Brasília Luxury Homes">
+      </a>
+      <a href="https://biositeprofissionalsite-tech.github.io/Saborcaseiroselfservice/" target="_blank" class="portfolio-item">
+        <img src="https://i.postimg.cc/NMdLGKHw/Screenshot_20260322_194742_2.jpg" alt="Sabor Caseiro Self Service">
+      </a>
+    </div>
+  </section>
+
+  <!-- Clientes -->
+  <section id="clientes" class="clientes">
+    <h2>Comentários de Clientes</h2>
+    <div class="clientes-container">
+      <div class="cliente">
+        <img src="https://i.postimg.cc/qvVSRjrP/1774218475609.png" alt="Cliente 1">
+        <p>"Meu site ficou rápido, moderno e sem dor de cabeça! Recomendo a Bio Sites 100%." </p>
+      </div>
+      <div class="cliente">
+        <img src="https://i.postimg.cc/qvVSRjrZ/1774218521569.png" alt="Cliente 2">
+        <p>"Serviço excelente! Hospedagem inclusa e preço justo, muito recomendado."</p>
+      </div>
+      <div class="cliente">
+        <img src="https://i.postimg.cc/VkQp6DwG/1774218547955.png" alt="Cliente 3">
+        <p>"Design moderno, conteúdo otimizado e atendimento rápido. Super satisfeito!"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <img src="https://i.postimg.cc/t4QwT2bv/1774218591728.png" alt="Contato">
+    <form action="mailto:enzobsr52@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="nome" placeholder="Seu Nome" required>
+      <input type="email" name="email" placeholder="Seu E-mail" required>
+      <input type="text" name="whatsapp" placeholder="Seu WhatsApp" required>
+      <textarea name="mensagem" rows="5" placeholder="Mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Botão WhatsApp flutuante -->
+  <div class="whatsapp-btn" onclick="window.open('https://wa.me/5561996213467', '_blank')">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    © 2026 Bio Sites. Todos os direitos reservados. | Instagram: <a href="https://www.instagram.com/biosites.profissional/" target="_blank">@biosites.profissional</a>
+  </footer>
+
+</body>
+  </html>
